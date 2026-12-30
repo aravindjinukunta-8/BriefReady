@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="BriefReady transforms unclear client requests into organized project briefs.">
+
+    <title>BriefReady — Turn Ideas Into Clear Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <a href="#" class="brand">
+            <span class="brand-icon">B</span>
+            <span>BriefReady<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav>
+            <a href="#analyzer">Analyzer</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#analyzer" class="nav-button">
+            Get Started ↗
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-tag">
+                    <span class="status-dot"></span>
+                    SMART PROJECT REQUIREMENT ANALYZER
+                </div>
+
+                <h1>
+                    Turn unclear ideas into
+                    <span>clear project plans.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Stop guessing what your client wants.
+                    Organize requirements, identify missing details,
+                    and ask the right questions with BriefReady.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#analyzer" class="primary-link">
+                        Analyze a Project <span>→</span>
+                    </a>
+
+                    <a href="#how-it-works" class="secondary-link">
+                        Discover how it works
+                    </a>
+
+                </div>
+
+                <div class="hero-trust">
+                    <span>✓ Clear requirements</span>
+                    <span>✓ Smart questions</span>
+                    <span>✓ Editable briefs</span>
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+
+                        <div>
+                            <span class="visual-label">
+                                PROJECT OVERVIEW
+                            </span>
+
+                            <h3>Project Clarity</h3>
+                        </div>
+
+                        <span class="visual-symbol">✦</span>
+
+                    </div>
+
+
+                    <div class="visual-progress">
+
+                        <div class="progress-row">
+                            <span>Requirements organized</span>
+                            <strong>80%</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="visual-stats">
+
+                        <div>
+                            <strong>04</strong>
+                            <span>Clear</span>
+                        </div>
+
+                        <div>
+                            <strong>01</strong>
+                            <span>Unclear</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>Missing</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="visual-message">
+                        <span>✦</span>
+                        <p>
+                            Better questions lead to better projects.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="visual-decoration"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANALYZER SECTION -->
+        <section class="analyzer-section" id="analyzer">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">THE ANALYZER</span>
+
+                <h2>Let's understand your project.</h2>
+
+                <p>
+                    Paste your client's request and let BriefReady
+                    organize the details.
+                </p>
+
+            </div>
+
+
+            <div class="analyzer-card">
+
+                <div class="analyzer-card-header">
+
+                    <div>
+                        <h3>Project Request</h3>
+                        <p>Describe what your client needs.</p>
+                    </div>
+
+                    <span class="input-tag">TEXT INPUT</span>
+
+                </div>
+
+
+                <textarea
+                    id="projectRequest"
+                    maxlength="5000"
+                    placeholder="Example: Create an e-commerce website for small businesses. Customers should be able to register, browse products, and make purchases. The website should support UPI payments..."
+                    aria-label="Enter your project request"
+                ></textarea>
+
+
+                <div class="input-footer">
+
+                    <span id="characterCount">
+                        0 / 5000 characters
+                    </span>
+
+                    <span>
+                        Maximum 5000 characters
+                    </span>
+
+                </div>
+
+
+                <div class="analyzer-actions">
+
+                    <button
+                        id="analyzeBtn"
+                        type="button"
+                        class="analyze-button"
+                    >
+                        Analyze Request <span>→</span>
+                    </button>
+
+
+                    <button
+                        id="clearBtn"
+                        type="button"
+                        class="clear-button"
+                    >
+                        Clear Request
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANALYSIS RESULTS -->
+            <section
+                id="results"
+                class="results-card"
+                aria-live="polite"
+                aria-atomic="false"
+            >
+
+                <div class="empty-state">
+
+                    <div class="empty-icon">✦</div>
+
+                    <h3>
+                        Your project insights will appear here.
+                    </h3>
+
+                    <p>
+                        Start by entering a client request above.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">SIMPLE WORKFLOW</span>
+
+                <h2>From confusion to clarity.</h2>
+
+                <p>
+                    Three simple steps to organize your project requirements.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <article class="step-card">
+
+                    <span class="step-number">01</span>
+
+                    <div class="step-icon">✎</div>
+
+                    <h3>Paste the request</h3>
+
+                    <p>
+                        Enter the project description received from your client.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span class="step-number">02</span>
+
+                    <div class="step-icon">⌕</div>
+
+                    <h3>Analyze the details</h3>
+
+                    <p>
+                        Identify clear requirements, unclear statements,
+                        and missing information.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span class="step-number">03</span>
+
+                    <div class="step-icon">▤</div>
+
+                    <h3>Create your brief</h3>
+
+                    <p>
+                        Answer questions, edit your project brief,
+                        and download it.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div>
+
+                <span class="eyebrow">ABOUT BRIEFREADY</span>
+
+                <h2>
+                    Better understanding.<br>
+                    Better project outcomes.
+                </h2>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    BriefReady helps freelancers, project coordinators,
+                    and small teams turn incomplete client requests into
+                    organized project briefs.
+                </p>
+
+                <p>
+                    This prototype uses rule-based analysis. Its findings
+                    should be reviewed and confirmed with the client before
+                    work begins.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <a href="#" class="brand footer-brand">
+
+            <span class="brand-icon">B</span>
+
+            <span>
+                BriefReady<span class="brand-dot">.</span>
+            </span>
+
+        </a>
+
+        <p>
+            Built with purpose by Team CODE TITANS.
+        </p>
+
+        <p>
+            Turning unclear requests into clearer plans.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
